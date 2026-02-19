@@ -1,0 +1,4 @@
+console.log('config.js');
+console.log('version 1');
+
+//restored version feature in google doc history
